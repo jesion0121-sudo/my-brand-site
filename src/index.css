@@ -3,9 +3,11 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 body {
   background-color: #c0c0c0;
 }
+
 ul {
   list-style: none;
 }
@@ -45,6 +47,8 @@ body {
   max-width: var(--inner);
   margin: 0 auto;
   padding: 0 20px;
+  position: relative;
+  height: 100%;
 }
 
 .section {
@@ -56,3 +60,14 @@ body {
 }
 
 
+.header .gnb,
+main,
+.footer {
+  transition: opacity 0.25s ease;
+}
+
+html.lang-fade .header .gnb,
+html.lang-fade main,
+html.lang-fade .footer {
+  opacity: 0;
+}
