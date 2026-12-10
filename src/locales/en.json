@@ -3,167 +3,168 @@
     "prev": "Previous slide",
     "next": "Next slide",
     "pause": "Pause",
-    "play": "Play"
+    "play": "Play",
+    "scroll": "SCROLL ↓",
+    "top": "TOP"
   },
   "header": {
     "menus": [
       "About",
-      "Business",
-      "Sustainability",
+      "Values",
+      "Collection",
       "Projects",
-      "Contact",
-      "Newsroom"
+      "Careers · Partners",
+      "Reviews"
     ]
   },
   "hero": {
     "slides": [
       {
-        "eyebrow": "VISION 2030",
+        "eyebrow": "DODOT DESIGN FURNITURE",
         "title": [
-          "Building trust through technology,",
-          "setting tomorrow's standard"
+          "Space Refined by",
+          "Lines and Planes"
         ],
-        "desc": "From materials to finished products, HANGYEOL builds a solid foundation for industry."
+        "desc": "Stripping away the excess for simpler daily living, crafted in steel and modular form."
       },
       {
-        "eyebrow": "GLOBAL NETWORK",
+        "eyebrow": "DODOT BEYOND THE ORDINARY",
         "title": [
-          "Across 14 countries,",
-          "one promise of quality"
+          "Same Question,",
+          "A Different Answer"
         ],
-        "desc": "Wherever we make it, the HANGYEOL standard stays the same."
+        "desc": "True to the fundamentals, never boxed in—furniture reimagined by DODOT."
       },
       {
-        "eyebrow": "SUSTAINABILITY",
+        "eyebrow": "DODOT DESIGNED FOR LIVING",
         "title": [
-          "Choosing the right path,",
-          "building a better future"
+          "Beauty Born",
+          "from Function"
         ],
-        "desc": "Putting the environment and safety first is the HANGYEOL way."
+        "desc": "Thoughtful storage, flow, and proportion—bringing practicality and beauty together."
       }
     ]
   },
-  "about": {
-    "title": "A standard in manufacturing and technology since 1998",
-    "button": "Our History →",
+  "identity": {
+    "title": "Where the Eye Rests, DODOT",
+    "items": [
+      {
+        "name": "MINIMAL DESIGN",
+        "desc": "[Description needed — collapsed in design]"
+      },
+      {
+        "name": "RELEVANT",
+        "desc": "Designed for spaces that reflect your taste—furniture that blends in effortlessly and stands as an object of its own."
+      },
+      {
+        "name": "REASONABLE",
+        "desc": "[Description needed — collapsed in design]"
+      },
+      {
+        "name": "QUALITY",
+        "desc": "[Description needed — collapsed in design]"
+      }
+    ]
+  },
+  "aboutUs": {
+    "eyebrow": "SINCE 2006",
+    "title": "Breaking the Mold with Line and Form",
     "desc": [
-      "Starting with automotive parts machining, HANGYEOL has grown into materials, mobility, energy and digital businesses.",
-      "No matter how much we grow, our first principle stays the same: the promised quality, on the promised date."
+      "Designers across disciplines came together to challenge conventional furniture. In a market dominated by bulky hutch desks, we introduced clean desks built on simple lines and planes—and brought durable STEEL into everyday furniture.",
+      "Today, DODOT continues to design differently."
     ],
-    "stats": [
-      {
-        "num": 28,
-        "unit": "yrs",
-        "label": "In business"
-      },
-      {
-        "num": 1200,
-        "unit": "",
-        "label": "Employees"
-      },
-      {
-        "num": 14,
-        "unit": "",
-        "label": "Countries"
-      },
-      {
-        "num": 340,
-        "unit": "B KRW",
-        "label": "Annual revenue"
-      }
-    ]
+    "button": ""
   },
-  "business": {
-    "title": "Our Business",
-    "link": "View key projects",
+  "collection": {
+    "title": "DODOT Today, A New Kind of",
+    "highlight": "'Different'",
+    "desc": [
+      "Designers across disciplines came together to challenge conventional furniture.",
+      "In a market dominated by bulky hutch desks, we introduced clean desks of lines and planes,",
+      "and brought durable STEEL into everyday furniture."
+    ],
     "items": [
-      {
-        "name": "Materials",
-        "desc": "We compound our own rubber and plastic materials to set the base quality of every part."
-      },
-      {
-        "name": "Components",
-        "desc": "We supply automotive sealing and anti-vibration parts to carmakers at home and abroad."
-      },
-      {
-        "name": "General Trading",
-        "desc": "Our network across 14 countries reliably connects raw materials and finished goods."
-      },
-      {
-        "name": "Sports Fashion",
-        "desc": "We work with global brands on footwear and apparel, from planning to production."
-      },
-      {
-        "name": "Chemical",
-        "desc": "We prepare for the next industry with eco-friendly materials and fine chemicals."
-      }
-    ]
-  },
-  "sustain": {
-    "title": "The right path over the easy one: our pursuit of a better future continues",
-    "items": [
-      "Social Contribution",
-      "Environment",
-      "Health & Safety",
-      "Ethics",
-      "Shared Growth",
-      "Talent Development"
+      "Office Chair",
+      "Bed",
+      "Chair",
+      "Rolling Cabinet",
+      "Storage Cabinet"
     ],
     "goTo": "Go to slide {{num}}"
   },
+  "image": {
+    "title": "Creating Something Different, Together",
+    "desc": [
+      "At DODOT, we believe the value of being different is limitless.",
+      "We're looking for talent and partner brands who share that vision and want to set new standards with us.",
+      "If you're ready to spark change with a fresh perspective, reach out anytime.",
+      "We'd love to hear from you and create a better kind of different together."
+    ],
+    "links": [
+      "Careers →",
+      "Careers →"
+    ]
+  },
   "projects": {
-    "title": "Key Projects",
-    "link": "View key projects",
-    "button": "Learn more →",
+    "title": "Featured Projects",
+    "button": "Learn More →",
     "items": [
       {
-        "name": "North America Plant 2",
-        "meta": "Overseas · 2026",
-        "title": "Faster, closer to our customers",
-        "desc": "Our second production base for the North American market. Local production cut lead times in half."
+        "name": "Custom Workspace",
+        "meta": "B2B Custom",
+        "title": "Design That Completes the Mood",
+        "desc": "Crafted with precision to match your interior aesthetic, elevating your workspace with a designer's touch."
       },
       {
-        "name": "Smart Factory Transition",
-        "meta": "Korea · 2025",
-        "title": "A factory run on data",
-        "desc": "Real-time monitoring on every line at Changwon Plant 1 cut the defect rate by 30%."
+        "name": "Quattro Air Shelving System",
+        "meta": "B2C Custom",
+        "title": "Tailored to Your Space, Previewed in 3D",
+        "desc": "Effortlessly configure your own shelving system in 3D, then order the exact setup you designed."
       }
     ]
   },
-  "recruit": {
-    "title": "We're looking for people and partners to grow with",
-    "desc": "Find job openings and business inquiries right below.",
-    "careers": "Careers →",
-    "contact": "Business Inquiry →"
-  },
-  "news": {
-    "title": "Newsroom",
-    "link": "View all",
-    "types": {
-      "press": "Press Release",
-      "video": "Videos",
-      "magazine": "Magazine"
-    }
+  "review": {
+    "title": "Customer Reviews",
+    "link": "View All Reviews →",
+    "button": "Read More →",
+    "items": [
+      {
+        "title": "Modern Marble Media Console",
+        "desc": "Cables stay neatly tucked away, keeping the living room clean."
+      },
+      {
+        "title": "Round Table Study",
+        "desc": "Opens up the flow and brings a cozy feel to the room."
+      },
+      {
+        "title": "Warm Loft Living Room",
+        "desc": "Love how the storage fits our high ceilings perfectly."
+      },
+      {
+        "title": "Sunlit Home Office",
+        "desc": "Soft light through the blinds really boosts my focus at home."
+      },
+      {
+        "title": "Minimal White Desk",
+        "desc": "Makes my small room feel so much more spacious."
+      }
+    ]
   },
   "footer": {
     "menus": [
       "About",
-      "Business",
-      "History",
-      "Sustainability",
+      "Values",
+      "Collection",
       "Projects",
-      "Newsroom",
-      "Contact"
+      "Careers · Partners",
+      "Reviews"
     ],
     "familySites": [
-      "HANGYEOL Materials",
-      "HANGYEOL Mobility",
-      "HANGYEOL Energy",
-      "HANGYEOL Digital"
+      "[FAMILY SITE dropdown items needed]"
     ],
-    "address": "12F HANGYEOL Tower, 00 Sejong-daero, Jung-gu, Seoul · CEO Kim Hangyeol · Business Reg. No. 000-00-00000",
+    "address": "7, Bangbaejungang-ro 29-gil, Seocho-gu, Seoul · CEO Yooseop Lee · Business Reg. 114-81-97860\nT. 02-585-8937 · E. info@dodot.co.kr",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
-    "copy": "© 2026 HANGYEOL. All rights reserved. (Fictional company for class)"
+    "copy": "© 2026 DODOT. ALL RIGHTS RESERVED."
   }
 }

@@ -1,25 +1,33 @@
-/* 로고 (Logo 컴포넌트, 헤더·푸터 공통): 마크 22×22 = 흰 막대 + 파란 막대 */
 .logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 22px;
-    font-weight: 700;
-    line-height: 1;
-    color: #fff;
+  display: inline-flex;
+  align-items: center;
+  color: #040000;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
 }
 
-.logo .mark {
-    display: flex;
-    gap: 4px;
+.logo:hover {
+  opacity: 0.72;
 }
 
-.logo .mark span {
-    width: 9px;
-    height: 22px;
-    background: #fff;
+/* Header.css의 .header h1 svg { height: 44px } 축소 왜곡을 막고 원본 1:1 픽셀(126×46)로 고정 */
+.logo .logo-svg,
+.header h1 .logo .logo-svg {
+  display: block;
+  width: 126px;
+  height: 46px;
+  shape-rendering: geometricPrecision;
 }
 
-.logo .mark span+span {
-    background: var(--point);
+/* 100% 배율에서 MINIMALISM의 0.84px 얇은 선이 끊겨 보이지 않도록 미세 보정 */
+.logo .logo-sub-paths {
+  stroke: currentColor;
+  stroke-width: 0.16px;
+  stroke-linejoin: round;
+}
+
+/* 푸터에서는 자동으로 흰색 적용 (footer 태그 또는 .footer 클래스 모두 대응) */
+footer .logo,
+.footer .logo {
+  color: #ffffff;
 }
