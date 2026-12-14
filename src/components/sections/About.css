@@ -1,0 +1,208 @@
+.about {
+  position: relative;
+  padding: 134px 0 100px;
+  min-height: 920px;
+  background-color: #ffffff;
+  color: #0b1f17;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.about .inner {
+  position: relative;
+  min-height: 686px;
+  padding: 60px 0 0;
+  isolation: isolate;
+}
+
+/* 피그마 배경 데코 원형 도형 (.inner 기준 좌표로 모든 화면 폭에서 정렬 유지) */
+.about .deco {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* Ellipse 3: 노란 원 (1920px 기준 left 166, top 608 → inner 기준 -74, 474) */
+.about .deco-yellow {
+  width: 74px;
+  height: 74px;
+  left: -74px;
+  top: 474px;
+  background-color: #f5c26b;
+  z-index: 0;
+}
+
+/* Rectangle 2: 검정 굵은 링 (inner 기준 left 1260, top -45) */
+.about .deco-ring {
+  box-sizing: border-box;
+  width: 480px;
+  height: 480px;
+  left: 1260px;
+  top: -45px;
+  background-color: #ffffff;
+  border: 22px solid #000000;
+  border-radius: 240px;
+  z-index: 0;
+}
+
+/* Ellipse 2: 파란 원 (1920px 기준 left 1506, top 74 → inner 기준 1266, -60) */
+.about .deco-blue {
+  width: 48px;
+  height: 48px;
+  left: 1266px;
+  top: -60px;
+  background-color: #1a6dff;
+  z-index: 2;
+}
+
+/* image 9: 우측 메인 이미지 (inner 기준 left 607, top 54, 918×645) */
+.about .visual {
+  position: absolute;
+  left: 607px;
+  top: 54px;
+  width: 918px;
+  height: 645px;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.about .visual img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* 내용: 텍스트 영역 (가장 앞층 z-index: 2) */
+.about .top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 684px;
+}
+
+.about .section-title {
+  margin-bottom: 0;
+}
+
+.about .section-title > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.about .section-title .eyebrow {
+  margin-bottom: 0;
+  font-family: 'Barlow', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0.14em;
+  color: #0b1f17;
+}
+
+.about .section-title .eyebrow .year {
+  font-variant-numeric: tabular-nums;
+}
+
+.about .section-title h2 {
+  font-family: 'Barlow', 'IBM Plex Sans KR', sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 38px;
+  color: #0b1f17;
+}
+
+.about .desc {
+  max-width: 684px;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 37px;
+}
+
+.about .desc p {
+  font-family: 'Asta Sans', 'IBM Plex Sans KR', sans-serif;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 30px;
+  color: #6f6f6f;
+}
+
+.about .desc p:first-child {
+  max-width: 578px;
+  font-weight: 400;
+}
+
+.about .desc p:nth-child(2) {
+  font-weight: 800;
+}
+
+/* 1480px 이하 뷰포트 여백 및 이미지 위치 보정 */
+@media (max-width: 1480px) {
+  .about .inner {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .about .visual {
+    left: auto;
+    right: -40px;
+    width: 58vw;
+    max-width: 918px;
+    height: auto;
+    aspect-ratio: 918 / 645;
+  }
+
+  .about .deco-ring {
+    left: auto;
+    right: -240px;
+  }
+
+  .about .deco-blue {
+    left: auto;
+    right: 170px;
+  }
+}
+
+/* 태블릿·모바일 (1024px 이하): 이미지가 텍스트 아래로 자연스럽게 내려오도록 */
+@media (max-width: 1024px) {
+  .about {
+    min-height: auto;
+    padding: 96px 0 80px;
+  }
+
+  .about .inner {
+    min-height: auto;
+    padding-top: 0;
+  }
+
+  .about .top {
+    max-width: 100%;
+  }
+
+  .about .desc p:first-child {
+    max-width: 100%;
+  }
+
+  .about .visual {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin-top: 40px;
+  }
+
+  .about .deco-yellow {
+    display: none;
+  }
+}
