@@ -1,8 +1,10 @@
 import React from 'react'
 
-const Button = () => {
+const Button = ({ href = '#', className = '', children }) => {
   return (
-    <div>Button</div>
+    <a href={href} className={`btn ${className}`.trim()}>
+      {children}
+    </a>
   )
 }
 
