@@ -94,15 +94,10 @@
   },
   "recruit": {
     "title": "Creating Something Different, Together",
-    "desc": [
-      "At DODOT, we believe the value of being different is limitless.",
-      "We're looking for talent and partner brands who share that vision and want to set new standards with us.",
-      "If you're ready to spark change with a fresh perspective, reach out anytime.",
-      "We'd love to hear from you and create a better kind of different together."
-    ],
+    "desc": "At DODOT, we believe the value of being different is limitless.\nWe're looking for talent and partner brands who share that vision and want to set new standards with us.\nIf you're ready to spark change with a fresh perspective, reach out anytime.\nWe'd love to hear from you and create a better kind of different together.",
     "links": [
-      "Careers →",
-      "Business Inquiry →"
+      "Careers",
+      "Business Inquiry"
     ]
   },
   "projects": {

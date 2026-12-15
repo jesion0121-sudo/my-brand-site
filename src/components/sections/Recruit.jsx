@@ -16,8 +16,8 @@ const Recruit = () => {
         <p>{t('recruit.desc')}</p>
       </div>
       <div className="buttons">
-        <Button className="white">{t('recruit.links')}</Button>
-        <Button className="line">{t('recruit.links')}</Button>
+        <Button className="white">{t('recruit.links.0')}</Button>
+        <Button className="line">{t('recruit.links.1')}</Button>
       </div>
 
     </section>
