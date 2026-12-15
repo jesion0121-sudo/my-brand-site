@@ -1,0 +1,17 @@
+.projects .row{
+  display: flex;
+  align-items: center;
+}
+.projects .row.reverse{
+flex-direction: row-reverse;
+}
+.projects .photo{
+  position: relative;
+  height: 470px;
+  overflow: hidden;
+}
+
+.projects .photo img{
+  object-fit: cover;
+  
+}
