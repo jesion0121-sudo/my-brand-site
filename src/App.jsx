@@ -5,10 +5,10 @@ import Footer from './components/layout/Footer'
 import Hero from './components/sections/Hero'
 import About from './components/sections/About'
 import Identity from './components/sections/Identity'
-import Sustainability from './components/sections/Sustainability'
 import Projects from './components/sections/Projects'
 import Recruit from './components/sections/Recruit'
-import News from './components/sections/News'
+import Review from './components/sections/Review'
+import Collection from './components/sections/Collection'
 
 function App() {
 
@@ -17,12 +17,12 @@ function App() {
       <Header/>
       <main>
         <Hero/>
-        <About/>
         <Identity />
-        <Sustainability/>
-        <Projects/>
+        <About/>
+        <Collection />
         <Recruit/>
-        <News/>
+        <Projects/>
+        <Review/>
       </main>
       <Footer/>
     </>

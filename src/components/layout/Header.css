@@ -45,20 +45,25 @@
 .header nav {
   display: flex;
   align-items: center;
+  min-width: 0;
+  justify-content: center;
+  flex: 1;
+  padding: 10%;
 }
 
 .header .gnb {
+  width: 100%;
   margin: 0;
   padding: 0;
   list-style: none;
   display: flex;
   align-items: center;
-  /* gap: 48px; */
+  justify-content: space-between;
 }
 
 .header .gnb li a {
   position: relative;
-  display: inline-block;
+  display: block;
   padding: 6px 0;
   font-family: 'Space Grotesk', 'IBM Plex Sans KR', 'Asta Sans', sans-serif;
   font-size: 17px;

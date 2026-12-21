@@ -121,7 +121,7 @@
   "review": {
     "title": "Customer Reviews",
     "link": "View All Reviews →",
-    "button": "Read More →",
+    "item_link": "Read More →",
     "items": [
       {
         "title": "Modern Marble Media Console",
