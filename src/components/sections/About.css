@@ -2,69 +2,71 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .about .inner {
-  padding-top: 6rem;
   display: flex;
   position: relative;
   min-height: 68.6rem;
   isolation: isolate;
 }
 
-/* 피그마 배경 데코 원형 도형 (.inner 기준 좌표로 모든 화면 폭에서 정렬 유지) */
+/* 피그마 배경 데코 원형 도형 (.about 기준 top, right 좌표로 .inner 안과 동일한 위치 유지) */
 .about .deco {
   position: absolute;
   border-radius: 50%;
   pointer-events: none;
 }
 
-/* Ellipse 3: 노란 원 (1920px 기준 left 166, top 608 → inner 기준 -74, 474) */
+/* Ellipse 3: 노란 원 (1920px 기준 top 608, inner 좌측 바깥 -74 → right: calc(50% + 72rem)) */
 .about .deco-yellow {
   width: 7.4rem;
   height: 7.4rem;
-  left: -7.4rem;
-  top: 47.4rem;
+  top: 60.8rem;
+  right: calc(50% + 72rem);
   background-color: #f5c26b;
   z-index: 0;
 }
 
-/* Rectangle 2: 검정 굵은 링 (inner 기준 left 1260, top -45) */
+/* Rectangle 2: 검정 굵은 링 (1920px 기준 top 89, right -60) */
 .about .deco-ring {
   box-sizing: border-box;
   width: 48rem;
   height: 48rem;
-  left: 126rem;
-  top: -4.5rem;
+  top: 8.9rem;
+  right: calc(50% - 102rem);
   background-color: #ffffff;
   border: 2.2rem solid #000000;
   border-radius: 24rem;
   z-index: 0;
 }
 
-/* Ellipse 2: 파란 원 (1920px 기준 left 1506, top 74 → inner 기준 1266, -60) */
+/* Ellipse 2: 파란 원 (1920px 기준 top 74, right 366) */
 .about .deco-blue {
   width: 4.8rem;
   height: 4.8rem;
-  left: 126.6rem;
-  top: -6rem;
+  top: 7.4rem;
+  right: calc(50% - 59.4rem);
   background-color: var(--point);
   z-index: 0;
 }
 
 
 .about .visual {
-  /* position: absolute; */
+  position: absolute;
   left: 60.7rem;
   top: 5.4rem;
-  width: 100%;
+  width: 90%;
   height: auto;
   z-index: 1;
   /* overflow: hidden; */
 }
 
 .about .visual img {
-  width: 100%;
+  width: 80%;
   height: auto;
   display: block;
   object-fit: cover;
@@ -80,6 +82,7 @@
   align-items: flex-start;
   gap: 2rem;
   max-width: 68.4rem;
+  flex: 1;
 }
 
 .about .section-title {
@@ -156,14 +159,19 @@
     }
 
 
+  .about .deco-yellow {
+    top: 60.8rem;
+    right: calc(100% - 3.7rem);
+  }
+
   .about .deco-ring {
-    left: auto;
-    right: -240px;
+    top: 8.9rem;
+    right: -24rem;
   }
 
   .about .deco-blue {
-    left: auto;
-    right: 170px;
+    top: 7.4rem;
+    right: 17rem;
   }
 }
 
@@ -229,19 +237,17 @@
     z-index: 1;
   }
 
-  /* Rectangle 2: 1024 기준 left 668, top 363 → inner 기준 65.23%, 273px */
+  /* Rectangle 2: 1024 기준 top 363, right -124 (left 668) */
   .about .deco-ring {
-    left: 65.23%;
-    right: auto;
-    top: 27.3rem;
+    top: 36.3rem;
+    right: -12.4rem;
     z-index: 0;
   }
 
-  /* Ellipse 2: 1024 기준 left 674, top 348 → inner 기준 65.82%, 258px */
+  /* Ellipse 2: 1024 기준 top 348, right 302 (left 674) */
   .about .deco-blue {
-    left: 65.82%;
-    right: auto;
-    top: 25.8rem;
+    top: 34.8rem;
+    right: 30.2rem;
     z-index: 0;
   }
 
@@ -299,8 +305,8 @@
     width: 30.8rem;
     height: 30.8rem;
     border-width: 1.5rem;
-    left: 65.9%;
-    top: 15.8rem;
+    top: 23rem;
+    right: -17.5rem;
   }
 
   .about .deco-blue {

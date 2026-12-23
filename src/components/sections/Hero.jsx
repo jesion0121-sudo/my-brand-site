@@ -38,10 +38,7 @@ const Hero = () => {
         <div className="text" key={current}>
           <p className="eyebrow">{slide.eyebrow}</p>
           <h1 className='h1_1'>
-            {slide.title[0]}
-          </h1>
-          <h1 className='h1_2'>
-            {slide.title[1]}
+            {slide.title[0]} {slide.title[1]}
           </h1>
           <p>{slide.desc}</p>
         </div>

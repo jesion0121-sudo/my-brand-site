@@ -50,12 +50,12 @@ const About = () => {
       className={inView ? 'section about in-view' : 'section about'}
       id='about'
     >
-      <div className="inner">
-        {/* 피그마 배경 데코 도형들 */}
+        {/* 데코 도형들 */}
         <span className="deco deco-yellow" aria-hidden="true" />
         <span className="deco deco-ring" aria-hidden="true" />
         <span className="deco deco-blue" aria-hidden="true" />
-
+        
+      <div className="inner">
         <div className="top">
           <div className="reveal" style={{ '--delay': '0ms' }}>
             <SectionTitle
