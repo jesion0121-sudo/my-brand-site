@@ -17,11 +17,11 @@ function App() {
       <Header/>
       <main>
         <Hero/>
-        <Identity />
         <About/>
+        <Identity />
         <Collection />
-        <Recruit/>
         <Projects/>
+        <Recruit/>
         <Review/>
       </main>
       <Footer/>

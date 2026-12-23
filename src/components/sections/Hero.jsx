@@ -25,7 +25,8 @@ const Hero = () => {
 
   const slide = slides[current]
   return (
-    <section className='hero'>
+    <section className='hero'
+    id='hero'>
       {images.map((img, index) => (
 
         <div key={img}

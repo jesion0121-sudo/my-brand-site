@@ -1,9 +1,5 @@
 .collection {
   position: relative;
-  min-height: 920px;
-  padding: 134px 0 100px;
-  background-color: #ffffff;
-  color: #0b1f17;
   isolation: isolate;
   overflow: hidden;
 }
@@ -12,7 +8,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 50px;
+  gap: 5rem;
 }
 
 /* 제목 영역 (피그마 Frame 61) */
@@ -23,13 +19,11 @@
   justify-content: center;
   align-items: center;
   text-align: center;
-  margin-bottom: 0;
   isolation: isolate;
 }
 
 .collection .section-title > div {
   position: relative;
-  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -38,21 +32,13 @@
 .collection .section-title h2 {
   position: relative;
   z-index: 1;
-  margin: 0;
-  font-family: 'IBM Plex Sans KR', sans-serif;
-  font-style: normal;
-  font-weight: 400;
-  font-size: 50px;
-  line-height: 75px;
-  text-align: center;
   white-space: nowrap;
-  color: #0b1f17;
 }
 
 .collection .section-title h2 .highlight {
   position: relative;
   display: inline-block;
-  padding: 0 6px;
+  padding: 0 0.6rem;
   isolation: isolate;
 }
 
@@ -60,11 +46,11 @@
 .collection .section-title h2 .highlight::before {
   content: '';
   position: absolute;
-  left: 20px;
+  left: 2rem;
   right: 0;
-  bottom: 10px;
-  height: 28px;
-  background-color: #1a6dff;
+  bottom: 1rem;
+  height: 2.8rem;
+  background-color: var(--point);
   z-index: -1;
   pointer-events: none;
 }
@@ -72,26 +58,20 @@
 .collection .section-title .title-desc {
   position: relative;
   z-index: 2;
-  max-width: 578px;
-  font-family: 'Asta Sans', 'IBM Plex Sans KR', sans-serif;
-  font-style: normal;
-  font-weight: 400;
-  font-size: 18px;
-  line-height: 30px;
+  max-width: 57.8rem;
   text-align: center;
-  color: #6f6f6f;
 }
 
 .collection .section-title .title-desc:first-of-type {
-  margin-top: 30px;
+  margin-top: 3rem;
 }
 
 /* 가구 슬라이더 영역 */
 .collection .slider {
   position: relative;
   width: 100vw;
-  max-width: 1920px;
-  height: 360px;
+  max-width: 192rem;
+  height: 36rem;
   overflow: hidden;
 }
 
@@ -107,12 +87,12 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 300px;
-  height: 320px;
-  margin-left: -150px;
-  margin-top: -160px;
+  width: 30rem;
+  height: 32rem;
+  margin-left: -15rem;
+  margin-top: -16rem;
   background-color: #ffffff;
-  border: 7px solid #f6f6f6;
+  border: 0.7rem solid #f6f6f6;
   overflow: hidden;
   transition: transform 1.5s ease-in-out, opacity 0.6s ease, border-color 0.4s ease;
   will-change: transform;
@@ -130,7 +110,7 @@
   align-items: center;
   width: 100%;
   height: 100%;
-  padding: 20px;
+  padding: 2rem;
 }
 
 .collection .slides li img {
@@ -147,27 +127,67 @@
   transform: scale(1.05);
 }
 
-@media (max-width: 1480px) {
-  .collection .inner {
-    padding-left: 40px;
-    padding-right: 40px;
-  }
-}
-
 @media (max-width: 1024px) {
   .collection {
-    min-height: auto;
-    padding: 96px 0 80px;
+    padding: 9rem 0;
+  }
+
+  .collection .inner {
+    gap: 3rem;
   }
 
   .collection .section-title h2 {
-    font-size: 36px;
-    line-height: 1.35;
+    white-space: nowrap;
+  }
+
+  .collection .section-title .title-desc:first-of-type {
+    margin-top: 1rem;
+  }
+
+  .collection .slider {
+    height: 34rem;
+  }
+}
+
+/* 모바일 (767px 이하): 390×844 시안 기준 */
+@media (max-width: 767px) {
+  .collection {
+    padding: 7.2rem 0;
+  }
+
+  .collection .inner {
+    padding-left: 0;
+    padding-right: 0;
+    gap: 3rem;
+  }
+
+  .collection .section-title {
+    padding: 0 2rem;
+  }
+
+  .collection .section-title h2 {
     white-space: normal;
   }
 
   .collection .section-title h2 .highlight::before {
-    bottom: 4px;
-    height: 18px;
+    left: 0.6rem;
+    bottom: 0.5rem;
+    height: 1.2rem;
+  }
+
+  .collection .section-title .title-desc {
+    max-width: 26rem;
+  }
+
+  .collection .section-title .title-desc:first-of-type {
+    margin-top: 2rem;
+  }
+
+  .collection .slider {
+    height: 21rem;
+  }
+
+  .collection .slides {
+    zoom: 0.61;
   }
 }

@@ -1,3 +1,8 @@
+html {
+  scroll-behavior: smooth;
+  font-size: 62.5%;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -5,7 +10,11 @@
 }
 
 body {
-  background-color: #c0c0c0;
+  background-color: #ffffff;
+  font-family: 'Asta Sans', sans-serif;
+  color: var(--title-color);
+  line-height: 1.5;
+  width: 100%;
 }
 
 ul {
@@ -28,17 +37,13 @@ button {
 }
 
 :root {
-  --inner: 1440px;
-  --header-inner: 1600px;
-  --point: #1e6bff;
+  --inner: 144rem;
+  --header-inner: 160rem;
+  --point: #1a6dff;
   --gray-bg: #f3f3f3;
-}
-
-body {
-  font-family: 'Noto Sans KR', sans-serif;
-  color: #111;
-  line-height: 1.5;
-  width: 100%;
+  --title-color: #0b1f17;
+  --text-gray: #6f6f6f;
+  --text-dark: #111111;
 }
 
 /* 2) 공통 */
@@ -46,13 +51,16 @@ body {
   width: 100%;
   max-width: var(--inner);
   margin: 0 auto;
-  padding: 0 20px;
   position: relative;
   height: 100%;
 }
 
 .section {
-  padding: 120px 0;
+  min-height: 92rem;
+  padding: 13.4rem 10rem;
+  background-color: #ffffff;
+  color: var(--title-color);
+  scroll-margin-top: 8.4rem;
 }
 
 .section.gray {
@@ -73,13 +81,14 @@ html.lang-fade .footer {
 }
 
 .section p {
-  font-size: 18px;
+  font-size: 1.8rem;
+  line-height: 3rem;
 }
 
 /* in-view */
 .reveal {
   opacity: 0;
-  transform: translateY(20px);
+  transform: translateY(2rem);
   transition: opacity 0.6s ease, transform 0.6s ease;
   transition-delay: var(--delay, 0s);
 }
@@ -87,27 +96,6 @@ html.lang-fade .footer {
 .in-view .reveal {
   opacity: 1;
   transform: translateY(0);
-}
-
-/* 섹션 제목 (SectionTitle 컴포넌트) */
-.section-title {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  margin-bottom: 60px;
-}
-
-.section-title .eyebrow {
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 3px;
-  color: #555;
-  margin-bottom: 12px;
-}
-
-.section-title h2 {
-  font-size: 48px;
-  line-height: 1.25;
 }
 
 /* btn */
@@ -118,11 +106,11 @@ html.lang-fade .footer {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  margin-top: 28px;
-  padding: 14px 44px;
-  border: 1px solid currentColor;
-  border-radius: 56px;
+  gap: 0.8rem;
+  margin-top: 2.8rem;
+  padding: 1.4rem 4.4rem;
+  border: 0.1rem solid currentColor;
+  border-radius: 5.6rem;
   color: inherit;
   transition: color 0.4s, border-color 0.4s;
 }
@@ -157,4 +145,30 @@ html.lang-fade .footer {
 .btn.white:hover {
   color: #111;
   border-color: #fff;
+}
+
+/* 공통 반응형 여백 및 섹션 규격 */
+@media (max-width: 1480px) {
+  .inner {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section {
+    min-height: auto;
+    padding: 9rem 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .inner {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .section {
+    padding: 7.2rem 0;
+  }
 }

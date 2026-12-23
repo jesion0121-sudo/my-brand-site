@@ -36,7 +36,8 @@ const Collection = () => {
   }
 
   return (
-    <section className='section  collection'>
+    <section className='section  collection'
+    id='collection'>
       <div className="inner">
         <SectionTitle
           title={

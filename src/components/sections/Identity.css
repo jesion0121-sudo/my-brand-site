@@ -1,50 +1,162 @@
+.identity .inner{
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
 .identity .btn.sm {
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 .identity .cards {
-    display: flex;
-    height: 540px;
-    gap: 12px;
+  display: flex;
+  height: 54rem;
+  gap: 1.2rem;
 }
 
 .identity .cards li {
-    flex: 1;
-    overflow: hidden;
-    position: relative;
-    color: #fff;
-    cursor: pointer;
-    transition: flex .5s;
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  color: #fff;
+  cursor: pointer;
+  transition: flex .5s;
 }
 
 .identity .cards li.active {
-    flex: 3;
+  flex: 3;
 }
 
 .identity .cards li img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.4)
+}
+
+.identity .cards h3 {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+
+.identity .cards li.active h3 {
+  font-size: 2rem;
+  line-height: 3rem;
 }
 
 .identity .cards .text {
-    position: absolute;
-    left: 28px;
-    bottom: 28px;
+  position: absolute;
+  left: 2.8rem;
+  bottom: 2.8rem;
+  right: 2.8rem;
 }
 
 .identity .cards .desc {
-    white-space: nowrap;
-    max-height: 0;
-    opacity: 0;
-    transition: opacity .4s, max-height 0.4s;
+  width: min(52rem, 36vw);
+  /* white-space: nowrap; */
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(0.8rem);
+  transition: opacity 0.3s ease, max-height 0.25s ease, transform 0.2s ease;
 }
 
+
 .identity .cards li.active .desc {
-    max-height: 30px;
-    opacity: 1;
-    transition-delay: .2s;
+  max-height: 9rem;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.35s ease 0.18s, max-height 0.8s ease 0.1s, transform 0.35s ease 0.18s;
+}
+
+/* 태블릿 (1024px 이하): 1024×768 시안 기준 */
+@media (max-width: 1024px) {
+  .identity .inner {
+    display: flex;
+    flex-direction: column;
+    gap: 8rem;
+  }
+
+  .identity .cards {
+    height: 32.9rem;
+    gap: 0.445rem;
+  }
+
+  .identity .cards .text {
+    left: 1.2rem;
+    right: 1.2rem;
+    bottom: 1.6rem;
+  }
+
+  .identity .cards h3 {
+    font-size: 1.38rem;
+    line-height: 1.4;
+  }
+
+  .identity .cards li.active h3 {
+    font-size: 2.48rem;
+    line-height: 3rem;
+  }
+
+  .identity .cards .desc {
+    width: 100%;
+    max-width: 42.6rem;
+    font-size: 1.24rem;
+    line-height: 2.1rem;
+  }
+}
+
+/* 모바일 (767px 이하): 390×844 시안 기준 (세로 4단 스택) */
+@media (max-width: 767px) {
+  .identity .inner {
+    gap: 3rem;
+  }
+
+  .identity .cards {
+    flex-direction: column;
+    height: auto;
+    gap: 0.5rem;
+  }
+
+  .identity .cards li {
+    flex: none;
+    width: 100%;
+    height: 9rem;
+  }
+
+  .identity .cards li.active {
+    flex: none;
+    height: 14rem;
+  }
+
+  .identity .cards .text {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .identity .cards h3 {
+    font-size: 1.2rem;
+    line-height: 1.4rem;
+  }
+
+  .identity .cards li.active h3 {
+    font-size: 1.5rem;
+    line-height: 1.8rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .identity .cards .desc {
+    width: 100%;
+    max-width: 100%;
+    font-size: 1rem;
+    line-height: 1.3rem;
+  }
+
+  .identity .cards li.active .desc {
+    max-height: 5rem;
+  }
 }

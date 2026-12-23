@@ -56,13 +56,6 @@ const About = () => {
         <span className="deco deco-ring" aria-hidden="true" />
         <span className="deco deco-blue" aria-hidden="true" />
 
-        <div
-          className="visual reveal"
-          style={{ '--delay': `${(descList.length + 1) * REVEAL_GAP}ms` }}
-        >
-          <img src="/images/aboutus.png" alt={t('aboutUs.title')} />
-        </div>
-
         <div className="top">
           <div className="reveal" style={{ '--delay': '0ms' }}>
             <SectionTitle
@@ -82,6 +75,13 @@ const About = () => {
             ))}
           </div>
         </div>
+        <div
+          className="visual reveal"
+          style={{ '--delay': `${(descList.length + 1) * REVEAL_GAP}ms` }}
+        >
+          <img src="/images/aboutus.png" alt={t('aboutUs.title')} />
+        </div>
+
       </div>
     </section>
   )

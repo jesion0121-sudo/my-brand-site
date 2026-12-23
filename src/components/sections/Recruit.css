@@ -1,10 +1,10 @@
 .recruit {
-  min-height: 685px;
-  padding: 134px 0;
+  min-height: 68.5rem;
+  padding: 13.4rem 0;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 50px;
+  gap: 5rem;
   background:
     linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
     url('/images/withus.png') center / cover no-repeat;
@@ -17,29 +17,29 @@
   max-width: var(--inner);
   height: auto;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 2rem;
 }
 
 /* 제목 + 설명 */
 .recruit h2 {
-  margin: 0 0 30px;
-  max-width: 838px;
+  margin: 0 0 3rem;
+  max-width: 83.8rem;
   font-family: 'IBM Plex Sans KR', sans-serif;
   font-style: normal;
   font-weight: 400;
-  font-size: 50px;
-  line-height: 75px;
+  font-size: 5rem;
+  line-height: 7.5rem;
   color: #ffffff;
 }
 
 .recruit p {
-  max-width: 629px;
+  max-width: 62.9rem;
   white-space: pre-line;
   font-family: 'Asta Sans', 'IBM Plex Sans KR', sans-serif;
   font-style: normal;
   font-weight: 400;
-  font-size: 18px;
-  line-height: 30px;
+  font-size: 1.8rem;
+  line-height: 3rem;
   color: rgba(255, 255, 255, 0.6);
 }
 
@@ -48,7 +48,7 @@
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 20px;
+  gap: 2rem;
 }
 
 /* 공통 .btn 스타일 해제 후 피그마 밑줄형 링크 버튼 적용 */
@@ -56,20 +56,20 @@
 .recruit .btn.line {
   position: relative;
   overflow: visible;
-  min-width: 160px;
-  height: 48px;
+  min-width: 16rem;
+  height: 4.8rem;
   margin-top: 0;
-  padding: 10px 4px 10px 0;
-  gap: 16px;
+  padding: 1rem 0.4rem 1rem 0;
+  gap: 1.6rem;
   border: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+  border-bottom: 0.1rem solid rgba(255, 255, 255, 0.45);
   border-radius: 0;
   justify-content: space-between;
   font-family: 'IBM Plex Sans KR', sans-serif;
   font-style: normal;
   font-weight: 400;
-  font-size: 16px;
-  line-height: 25px;
+  font-size: 1.6rem;
+  line-height: 2.5rem;
   color: #ffffff;
   transition: color 0.3s ease;
 }
@@ -81,10 +81,10 @@
   display: block;
   position: absolute;
   left: 0;
-  bottom: -1px;
+  bottom: -0.1rem;
   top: auto;
   width: 100%;
-  height: 2px;
+  height: 0.2rem;
   aspect-ratio: auto;
   border-radius: 0;
   background-color: #ffffff;
@@ -114,33 +114,87 @@
 
 .recruit .btn.white:hover::after,
 .recruit .btn.line:hover::after {
-  transform: translateX(4px);
+  transform: translateX(0.4rem);
 }
 
 /* 1480px 이하 뷰포트 좌우 여백 보정 */
 @media (max-width: 1480px) {
   .recruit .inner,
   .recruit .buttons {
-    padding: 0 40px;
+    padding: 0 4rem;
   }
 }
 
-/* 태블릿·모바일 (1024px 이하) */
+/* 태블릿 (1024px 이하): 1024×768 시안 기준 (가운데 정렬) */
 @media (max-width: 1024px) {
   .recruit {
-    min-height: auto;
-    padding: 96px 0;
-    gap: 36px;
+    min-height: 52.3rem;
+    padding: 9rem 0;
+    gap: 5rem;
+    text-align: center;
+  }
+
+  .recruit .inner,
+  .recruit .buttons {
+    padding: 0 3rem;
   }
 
   .recruit h2 {
-    font-size: 38px;
-    line-height: 1.35;
-    margin-bottom: 20px;
+    max-width: 83.8rem;
+    margin: 0 auto 3rem;
+    font-size: 5rem;
+    line-height: 7.5rem;
+  }
+
+  .recruit p {
+    margin: 0 auto;
+    color: #ffffff;
   }
 
   .recruit .buttons {
+    justify-content: center;
     flex-wrap: wrap;
-    gap: 16px 20px;
+    gap: 2rem;
+  }
+}
+
+/* 모바일 (767px 이하): 390×844 시안 기준 (버튼 세로 배치) */
+@media (max-width: 767px) {
+  .recruit {
+    min-height: 50.1rem;
+    padding: 7.2rem 0;
+    gap: 2rem;
+  }
+
+  .recruit .inner,
+  .recruit .buttons {
+    padding: 0 2rem;
+  }
+
+  .recruit h2 {
+    margin-bottom: 1.2rem;
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 3rem;
+  }
+
+  .recruit p {
+    max-width: 27.4rem;
+    font-size: 1.2rem;
+    line-height: 2rem;
+  }
+
+  .recruit .buttons {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .recruit .btn.white,
+  .recruit .btn.line {
+    min-width: 12.8rem;
+    width: 12.8rem;
+    font-size: 1.2rem;
   }
 }

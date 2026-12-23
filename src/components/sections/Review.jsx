@@ -16,7 +16,7 @@ const Review = () => {
   const reviewItems = t('review.items', { returnObjects: true })
 
   return (
-    <section className='section review'>
+    <section className='section review' id='review'>
       <div className="inner">
         <SectionTitle
           title={t('review.title', { returnObjects: true })}

@@ -1,4 +1,5 @@
 import React from 'react'
+import './SectionTitle.css'
 
 const SectionTitle = ({ eyebrow, title, linkText, linkClass, desc }) => {
   const descList = !desc ? [] : Array.isArray(desc)? desc : [desc]

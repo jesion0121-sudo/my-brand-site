@@ -1,17 +1,14 @@
 .about {
   position: relative;
-  padding: 134px 0 100px;
-  min-height: 920px;
-  background-color: #ffffff;
-  color: #0b1f17;
   isolation: isolate;
   overflow: hidden;
 }
 
 .about .inner {
+  padding-top: 6rem;
+  display: flex;
   position: relative;
-  min-height: 686px;
-  padding: 60px 0 0;
+  min-height: 68.6rem;
   isolation: isolate;
 }
 
@@ -24,10 +21,10 @@
 
 /* Ellipse 3: 노란 원 (1920px 기준 left 166, top 608 → inner 기준 -74, 474) */
 .about .deco-yellow {
-  width: 74px;
-  height: 74px;
-  left: -74px;
-  top: 474px;
+  width: 7.4rem;
+  height: 7.4rem;
+  left: -7.4rem;
+  top: 47.4rem;
   background-color: #f5c26b;
   z-index: 0;
 }
@@ -35,40 +32,40 @@
 /* Rectangle 2: 검정 굵은 링 (inner 기준 left 1260, top -45) */
 .about .deco-ring {
   box-sizing: border-box;
-  width: 480px;
-  height: 480px;
-  left: 1260px;
-  top: -45px;
+  width: 48rem;
+  height: 48rem;
+  left: 126rem;
+  top: -4.5rem;
   background-color: #ffffff;
-  border: 22px solid #000000;
-  border-radius: 240px;
+  border: 2.2rem solid #000000;
+  border-radius: 24rem;
   z-index: 0;
 }
 
 /* Ellipse 2: 파란 원 (1920px 기준 left 1506, top 74 → inner 기준 1266, -60) */
 .about .deco-blue {
-  width: 48px;
-  height: 48px;
-  left: 1266px;
-  top: -60px;
-  background-color: #1a6dff;
-  z-index: 2;
+  width: 4.8rem;
+  height: 4.8rem;
+  left: 126.6rem;
+  top: -6rem;
+  background-color: var(--point);
+  z-index: 0;
 }
 
-/* image 9: 우측 메인 이미지 (inner 기준 left 607, top 54, 918×645) */
+
 .about .visual {
-  position: absolute;
-  left: 607px;
-  top: 54px;
-  width: 918px;
-  height: 645px;
+  /* position: absolute; */
+  left: 60.7rem;
+  top: 5.4rem;
+  width: 100%;
+  height: auto;
   z-index: 1;
-  overflow: hidden;
+  /* overflow: hidden; */
 }
 
 .about .visual img {
   width: 100%;
-  height: 100%;
+  height: auto;
   display: block;
   object-fit: cover;
 }
@@ -81,27 +78,27 @@
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  gap: 20px;
-  max-width: 684px;
+  gap: 2rem;
+  max-width: 68.4rem;
 }
 
 .about .section-title {
   margin-bottom: 0;
 }
 
-.about .section-title > div {
+.about .section-title>div {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 17px;
+  gap: 1.7rem;
 }
 
 .about .section-title .eyebrow {
   margin-bottom: 0;
   font-family: 'Barlow', sans-serif;
   font-weight: 700;
-  font-size: 16px;
-  line-height: 19px;
+  font-size: 1.6rem;
+  line-height: 1.9rem;
   letter-spacing: 0.14em;
   color: #0b1f17;
 }
@@ -111,32 +108,27 @@
 }
 
 .about .section-title h2 {
-  font-family: 'Barlow', 'IBM Plex Sans KR', sans-serif;
-  font-weight: 400;
-  font-size: 32px;
-  line-height: 38px;
-  color: #0b1f17;
+  /* font-family: 'Barlow', 'IBM Plex Sans KR', sans-serif;
+  font-size: 3.2rem; */
+  /* line-height: 3.8rem; */
+  text-align: left;
 }
 
 .about .desc {
-  max-width: 684px;
-  padding: 20px 0;
+  max-width: 68.4rem;
+  padding: 2rem 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 37px;
+  gap: 3.7rem;
 }
 
 .about .desc p {
-  font-family: 'Asta Sans', 'IBM Plex Sans KR', sans-serif;
-  font-style: normal;
-  font-size: 18px;
-  line-height: 30px;
-  color: #6f6f6f;
+  color: var(--text-gray);
 }
 
 .about .desc p:first-child {
-  max-width: 578px;
+  max-width: 57.8rem;
   font-weight: 400;
 }
 
@@ -152,13 +144,17 @@
   }
 
   .about .visual {
-    left: auto;
-    right: -40px;
-    width: 58vw;
+    display: flex;
+    width: 100%;
     max-width: 918px;
     height: auto;
-    aspect-ratio: 918 / 645;
+    justify-content: center;
+    align-items: center;
   }
+    .about .visual img {
+      display: block;
+    }
+
 
   .about .deco-ring {
     left: auto;
@@ -171,24 +167,53 @@
   }
 }
 
-/* 태블릿·모바일 (1024px 이하): 이미지가 텍스트 아래로 자연스럽게 내려오도록 */
+/* 태블릿·모바일 (1024px 이하): 피그마 1024 시안(1024×1196)과 동일하게 배치 */
 @media (max-width: 1024px) {
   .about {
-    min-height: auto;
-    padding: 96px 0 80px;
+    min-height: 119.6rem;
+    padding: 9rem 0 11.6rem;
   }
 
   .about .inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
     min-height: auto;
-    padding-top: 0;
+    padding: 0 3rem;
   }
 
   .about .top {
-    max-width: 100%;
+    width: 100%;
+    max-width: 96.4rem;
+    margin: 0 auto;
+    align-items: center;
+    gap: 2rem;
   }
 
+  .about .section-title>div {
+    align-items: center;
+    text-align: center;
+  }
+
+  .about .section-title h2 {
+    font-size: 3.2rem;
+    line-height: 3.8rem;
+    text-align: center;
+  }
+
+  .about .desc {
+    width: 100%;
+    max-width: 96.4rem;
+    padding: 2rem 0;
+    align-items: center;
+    gap: 3.7rem;
+  }
+
+  .about .desc p,
   .about .desc p:first-child {
     max-width: 100%;
+    text-align: center;
+    color: #000000;
   }
 
   .about .visual {
@@ -197,12 +222,88 @@
     right: auto;
     top: auto;
     width: 100%;
-    max-width: 100%;
+    max-width: 91.8rem;
     height: auto;
-    margin-top: 40px;
+    aspect-ratio: 918 / 645;
+    margin-top: 0;
+    z-index: 1;
+  }
+
+  /* Rectangle 2: 1024 기준 left 668, top 363 → inner 기준 65.23%, 273px */
+  .about .deco-ring {
+    left: 65.23%;
+    right: auto;
+    top: 27.3rem;
+    z-index: 0;
+  }
+
+  /* Ellipse 2: 1024 기준 left 674, top 348 → inner 기준 65.82%, 258px */
+  .about .deco-blue {
+    left: 65.82%;
+    right: auto;
+    top: 25.8rem;
+    z-index: 0;
   }
 
   .about .deco-yellow {
+    display: none;
+  }
+}
+
+/* 모바일 (767px 이하): 390×844 시안 기준 */
+@media (max-width: 767px) {
+  .about {
+    min-height: 56.8rem;
+    padding: 7.2rem 0;
+  }
+
+  .about .inner {
+    padding: 0 2rem;
+  }
+
+  .about .top {
+    gap: 0.8rem;
+  }
+
+  .about .section-title>div {
+    gap: 0.8rem;
+  }
+
+  .about .section-title .eyebrow {
+    font-size: 1.2rem;
+    line-height: 1.6rem;
+  }
+
+  .about .section-title h2 {
+    font-size: 2.2rem;
+    line-height: 2.8rem;
+  }
+
+  .about .desc {
+    padding: 0.8rem 0;
+    gap: 1.48rem;
+  }
+
+  .about .desc p {
+    font-size: 1.2rem;
+    line-height: 2rem;
+  }
+
+  .about .visual {
+    max-width: 36.75rem;
+    margin: 1.2rem auto 0;
+  }
+
+  .about .deco-ring {
+    display: block;
+    width: 30.8rem;
+    height: 30.8rem;
+    border-width: 1.5rem;
+    left: 65.9%;
+    top: 15.8rem;
+  }
+
+  .about .deco-blue {
     display: none;
   }
 }

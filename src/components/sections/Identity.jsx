@@ -21,10 +21,7 @@ const Identity = () => {
     <section className='section gray identity' id='identity'>
       <div className="inner">
         <SectionTitle
-        eyebrow="Identity"
         title={t('identity.title')} 
-        linkText={t('identity.link')}
-        linkClass='sm'
         />
         <ul className='cards'>
           {identity.map((item, index)=>(

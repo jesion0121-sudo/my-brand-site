@@ -14,15 +14,15 @@
 .logo .logo-svg,
 .header h1 .logo .logo-svg {
   display: block;
-  width: 126px;
-  height: 46px;
+  width: 12.6rem;
+  height: 4.6rem;
   shape-rendering: geometricPrecision;
 }
 
 /* 100% 배율에서 MINIMALISM의 0.84px 얇은 선이 끊겨 보이지 않도록 미세 보정 */
 .logo .logo-sub-paths {
   stroke: currentColor;
-  stroke-width: 0.16px;
+  stroke-width: 0.016rem;
   stroke-linejoin: round;
 }
 
@@ -30,4 +30,11 @@
 footer .logo,
 .footer .logo {
   color: #ffffff;
+}
+
+@media (max-width: 767px) {
+  .header h1 .logo .logo-svg {
+    width: 10.08rem;
+    height: auto;
+  }
 }

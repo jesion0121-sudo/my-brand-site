@@ -1,0 +1,78 @@
+.section-title > div {
+  width: 100%;
+}
+
+.section-title h2 {
+  font-family: 'IBM Plex Sans KR', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 5rem;
+  line-height: 7.5rem;
+  text-align: center;
+  color: var(--title-color);
+}
+
+.section-title .linkClass {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 0;
+  gap: 0.5rem;
+  font-family: 'IBM Plex Sans KR', sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 2.5rem;
+  color: var(--text-dark);
+}
+
+.section-title .title-desc {
+  font-family: 'Asta Sans', 'IBM Plex Sans KR', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.8rem;
+  line-height: 3rem;
+  color: var(--text-gray);
+}
+
+@media (max-width: 1024px) {
+  .section-title h2 {
+    font-size: 5rem;
+    line-height: 7.5rem;
+  }
+
+  .section-title .linkClass {
+    gap: 0.35rem;
+    font-size: 1.2rem;
+  }
+
+  .section-title .title-desc {
+    text-align: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .section-title > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .section-title h2 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    line-height: 3.8rem;
+  }
+
+  .section-title .linkClass {
+    gap: 0.35rem;
+    font-size: 1rem;
+  }
+
+  .section-title .title-desc {
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 2rem;
+  }
+}

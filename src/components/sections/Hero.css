@@ -1,7 +1,7 @@
 .hero {
   position: relative;
   width: 100%;
-  height: 920px;
+  height: 92rem;
   color: #ffffff;
   background: #222222;
   overflow: hidden;
@@ -28,10 +28,10 @@
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: 1440px;
+  max-width: 144rem;
   height: 100%;
   margin: 0 auto;
-  padding: 212px 0 168px;
+  padding: 21.2rem 0 16.8rem;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -42,7 +42,7 @@
 /* 텍스트 블록 (max-width: 734px) */
 .hero .text {
   width: 100%;
-  max-width: 734px;
+  max-width: 73.4rem;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -54,8 +54,8 @@
   font-family: 'Barlow', sans-serif;
   font-style: normal;
   font-weight: 700;
-  font-size: 20px;
-  line-height: 66px;
+  font-size: 2rem;
+  line-height: 6.6rem;
   letter-spacing: 0.2em;
   color: #ffffff;
 }
@@ -68,17 +68,17 @@
 }
 
 .hero h1.h1_1 {
-  font-size: 50px;
+  font-size: 5rem;
   font-weight: 400;
   line-height: 1.35;
-  margin-bottom: 5px;
+  margin-bottom: 0.5rem;
 }
 
 .hero h1.h1_2 {
-  font-size: 64px;
+  font-size: 6.4rem;
   font-weight: 700;
   line-height: 1.3;
-  margin-bottom: 20px;
+  margin-bottom: 2rem;
 }
 
 .hero .text > p:last-child {
@@ -86,15 +86,15 @@
   font-family: 'Space Grotesk', 'Asta Sans', 'IBM Plex Sans KR', sans-serif;
   font-style: normal;
   font-weight: 300;
-  font-size: 26px;
-  line-height: 40px;
+  font-size: 2.6rem;
+  line-height: 4rem;
   color: rgba(255, 255, 255, 0.8);
 }
 
 @keyframes heroUp {
   from {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(3rem);
   }
   to {
     opacity: 1;
@@ -105,42 +105,42 @@
 /* 하단 컨트롤 바 (1440px × 40px) */
 .hero .controls {
   width: 100%;
-  height: 40px;
+  height: 4rem;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 2rem;
 }
 
 .hero .count {
   margin: 0;
-  min-width: 60px;
+  min-width: 6rem;
   font-family: 'Asta Sans', sans-serif;
   font-style: normal;
   font-weight: 400;
-  font-size: 18px;
-  line-height: 30px;
+  font-size: 1.8rem;
+  line-height: 3rem;
   color: #ffffff;
   display: flex;
   align-items: baseline;
-  gap: 4px;
+  gap: 0.4rem;
 }
 
 .hero .count strong {
-  font-size: 22px;
+  font-size: 2.2rem;
   font-weight: 700;
 }
 
 .hero .count span {
-  font-size: 16px;
+  font-size: 1.6rem;
   opacity: 0.7;
 }
 
 /* 슬라이드 진행 바 */
 .hero .bar {
-  width: 220px;
-  height: 2px;
+  width: 22rem;
+  height: 0.2rem;
   background-color: rgba(255, 255, 255, 0.25);
-  margin-left: 16px;
+  margin-left: 1.6rem;
   overflow: hidden;
 }
 
@@ -168,17 +168,17 @@
 .hero .buttons {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 1.2rem;
 }
 
 .hero .buttons button {
-  width: 40px;
-  height: 40px;
+  width: 4rem;
+  height: 4rem;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  border: 0.1rem solid rgba(255, 255, 255, 0.7);
   background-color: transparent;
   color: rgba(255, 255, 255, 0.82);
-  font-size: 14px;
+  font-size: 1.4rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -196,7 +196,7 @@
 .hero .scroll {
   margin-left: auto;
   font-family: 'Barlow', sans-serif;
-  font-size: 13px;
+  font-size: 1.3rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   color: rgba(255, 255, 255, 0.85);
@@ -205,7 +205,100 @@
 /* 1480px 이하 뷰포트 좌우 안전 여백 */
 @media (max-width: 1480px) {
   .hero .inner {
-    padding-left: 40px;
-    padding-right: 40px;
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}
+
+/* 태블릿 (1024px 이하): 1024×768 시안 기준 */
+@media (max-width: 1024px) {
+  .hero {
+    height: 76.8rem;
+  }
+
+  .hero .inner {
+    padding: 15rem 4rem 0;
+    justify-content: center;
+    gap: 12rem;
+  }
+}
+
+/* 모바일 (767px 이하): 390×844 시안 기준 */
+@media (max-width: 767px) {
+  .hero {
+    height: 67.2rem;
+  }
+
+  .hero .inner {
+    padding: 7.2rem 2rem;
+    justify-content: flex-end;
+    gap: 6rem;
+  }
+
+  .hero .text {
+    max-width: 100%;
+  }
+
+  .hero .eyebrow {
+    font-size: 1.2rem;
+    line-height: 2.6rem;
+  }
+
+  .hero h1.h1_1,
+  .hero h1.h1_2 {
+    font-size: 3rem;
+    line-height: 3.2rem;
+  }
+
+  .hero h1.h1_1 {
+    margin-bottom: 0.2rem;
+  }
+
+  .hero h1.h1_2 {
+    margin-bottom: 1.16rem;
+  }
+
+  .hero .text > p:last-child {
+    font-size: 1.5rem;
+    line-height: 2.5rem;
+  }
+
+  .hero .controls {
+    height: 2.6rem;
+    gap: 0.8rem;
+  }
+
+  .hero .count {
+    min-width: auto;
+    font-size: 1.2rem;
+    line-height: 1.6rem;
+  }
+
+  .hero .count strong {
+    font-size: 1.4rem;
+  }
+
+  .hero .count span {
+    font-size: 1.1rem;
+  }
+
+  .hero .bar {
+    width: 8.8rem;
+    height: 0.1rem;
+    margin-left: 0.8rem;
+  }
+
+  .hero .buttons {
+    gap: 0.48rem;
+  }
+
+  .hero .buttons button {
+    width: 2.6rem;
+    height: 2.6rem;
+    font-size: 1.1rem;
+  }
+
+  .hero .scroll {
+    display: none;
   }
 }
